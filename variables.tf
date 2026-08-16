@@ -18,7 +18,7 @@ variable "region" {
 variable "my_ip" {
   type        = string
   description = "Your IP address for security group"
-  default     = "41.238.241.220/32"
+  default     = "197.37.171.17/32"
 }
 
 variable "cidr_ipv4_open_to_all" {
